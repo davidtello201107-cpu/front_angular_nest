@@ -1,5 +1,4 @@
-# See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
-
+# See https://github.com/davidtello201107-cpu/front_angular_nest.git
 # Compiled output
 /dist
 /tmp
@@ -40,3 +39,14 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS
+desktop.ini
