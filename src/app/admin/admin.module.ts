@@ -3,21 +3,18 @@ import { CommonModule } from '@angular/common';
 
 import { AdminRoutingModule } from './admin-routing.module';
 import { PerfilComponent } from './componets/perfil/perfil.component';
-import { ProductoComponent } from './inventario/components/producto/producto.component';
-import { CategoriaComponent } from './inventario/components/categoria/categoria.component';
 import { ClienteComponent } from './componets/cliente/cliente.component';
-
+import { InventarioModule } from './inventario/inventario.module';
 
 @NgModule({
   declarations: [
     PerfilComponent,
-    ProductoComponent,
-    CategoriaComponent,
     ClienteComponent
   ],
   imports: [
     CommonModule,
-    AdminRoutingModule
+    AdminRoutingModule,
+    InventarioModule
   ]
 })
 export class AdminModule { }
